@@ -1,5 +1,7 @@
 # DSH Creative Studio
 
+[English](README.md) | 中文
+
 **面向 DeepSeek Harness 的 Agentic 创意工作流。**
 
 把人的想象，推进为完整的交互式数字体验。
@@ -199,7 +201,7 @@ Host 入口使用纯 ESM JavaScript 而不是 TypeScript，这样 `dsh plugin ad
 
 ## 兼容性与安全
 
-- **DSH 兼容性**：`engines.dsh` 声明为 `^0.3.0-rc.2`。
+- **DSH 兼容性**：`engines.dsh` 声明为 `^0.3.0-rc.2`；开发期间已在 0.3.0-rc.2 profile 中安装并加载。
 - **运行时**：Host-only。只使用 Node 内置模块，通过 `ctx.skills.register()` 注册技能。没有浏览器端代码。
 - **网络**：无。不下载远程 Skill、资源，也不发送遥测。
 - **文件**：Skill 只读取包内的 `SKILL.md`；引用文档由 Agent 通过 `resourceBase` 按需读取。
@@ -222,6 +224,8 @@ npm test
 - `resourceBase` 指向包内的技能目录；
 - `package.json`、bundle patch、locale 与 icon 存在且一致；
 - 技能引用文档齐全。
+
+此外，插件已从 GitHub 安装到 DeepSeek Harness 0.3.0-rc.2：在独立 profile 中用 `dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio` 验证了安装与组合，在桌面 profile 中通过插件管理器验证了安装；`creative-studio` 已出现在会话技能目录中并成功加载。
 
 ## 路线图
 

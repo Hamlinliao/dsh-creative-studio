@@ -1,5 +1,7 @@
 # DSH Creative Studio
 
+English | [中文](README.zh-CN.md)
+
 **Agentic creative workflow for DeepSeek Harness.**
 
 Turn human imagination into complete interactive digital experiences.
@@ -212,7 +214,7 @@ The Host entry is plain ESM JavaScript rather than TypeScript so `dsh plugin add
 
 ## Compatibility and safety
 
-- **DSH compatibility:** declared through `engines.dsh` as `^0.3.0-rc.2`.
+- **DSH compatibility:** declared through `engines.dsh` as `^0.3.0-rc.2`; installed and loaded on a 0.3.0-rc.2 profile during development.
 - **Runtime:** Host-only. It uses Node's built-in modules and registers a skill. There is no browser half and no client bundle.
 - **Network:** none. The plugin does not fetch remote skills, assets, or telemetry.
 - **Files:** the skill reads only the package's bundled `SKILL.md`. Its reference files are loaded by the agent through the skill's `resourceBase`.
@@ -238,7 +240,7 @@ The test suite uses Node's built-in test runner and verifies:
 - the package manifest, bundle patch, locales, and icon are present and internally consistent;
 - required skill references exist.
 
-The package can be installed into an isolated DSH profile with `dsh plugin add`; the bundle is added to the profile and its row appears in the composed configuration.
+The package was installed on DeepSeek Harness 0.3.0-rc.2 from GitHub (`dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio` in an isolated profile) and in the Desktop profile through the plugin manager. On the live profile the `creative-studio` skill appears in the session catalog and loads successfully.
 
 ## Roadmap
 
