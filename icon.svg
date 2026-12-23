@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <mask id="spark-cutout">
+    <rect width="36" height="36" fill="white"/>
+    <circle cx="18" cy="18" r="3.7" fill="black"/>
+  </mask>
+  <path d="M18 4.3C18.75 10.95 21.15 14.25 27.7 17.5C21.15 20.75 18.75 24.05 18 30.7C17.25 24.05 14.85 20.75 8.3 17.5C14.85 14.25 17.25 10.95 18 4.3Z" fill="#B5492F" mask="url(#spark-cutout)"/>
+  <circle cx="18" cy="18" r="3.7" stroke="#14243D" stroke-width="1.15"/>
+  <path d="M27.3 8.2C28.25 9.15 28.25 10.55 27.3 11.35" stroke="#14243D" stroke-width="1.25" stroke-linecap="round"/>
+  <circle cx="29.1" cy="6.85" r="1.3" fill="#14243D"/>
+</svg>

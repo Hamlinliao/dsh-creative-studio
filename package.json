@@ -1,0 +1,62 @@
+{
+  "name": "dsh-creative-studio",
+  "version": "0.1.0",
+  "description": "An agentic creative workflow for DeepSeek Harness: plan, direct, build, sound, validate, and deliver interactive digital experiences.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "src",
+    "skills",
+    "examples",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "agent-skills",
+    "creative-coding",
+    "creative-technology",
+    "creative-workflow",
+    "interactive-art",
+    "generative-art",
+    "procedural-audio",
+    "web-audio",
+    "playwright"
+  ],
+  "license": "MIT",
+  "author": "Hamlin Liao (https://github.com/Hamlinliao)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hamlinliao/dsh-creative-studio.git"
+  },
+  "homepage": "https://github.com/Hamlinliao/dsh-creative-studio#readme",
+  "bugs": {
+    "url": "https://github.com/Hamlinliao/dsh-creative-studio/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

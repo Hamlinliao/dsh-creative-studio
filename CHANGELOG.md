@@ -1,0 +1,11 @@
+# Changelog
+
+## [0.1.0] — 2026-12-23
+
+Initial public release.
+
+- Adds a native DeepSeek Harness plugin bundle that registers the `creative-studio` runtime skill.
+- Adds a six-phase creative workflow: Creative Planning, Visual Direction, Motion & Interaction, Procedural Audio, Experience Validation, and Creative Delivery.
+- Includes on-demand references for each phase, including browser validation and Web Audio recipes.
+- Includes two retrospective case studies based on *风阅秋日 / A Day in the Autumn Wind* and *龙游十一味 / Longyou Eleven Tastes*.
+- Adds unit tests for plugin registration, skill content, manifests, locales, and package resources.
