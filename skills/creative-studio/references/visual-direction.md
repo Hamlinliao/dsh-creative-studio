@@ -96,3 +96,4 @@ Before building every scene, build one representative frame.
 - One signature visual idea is recognizable without reading the title.
 - Text is legible at the smallest supported viewport.
 - Original assets and cultural details are documented.
+- The visual system and style-frame path are recorded in `docs/experience-spec.md`.

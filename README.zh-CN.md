@@ -47,13 +47,13 @@ Creative Studio 是一个以 Skill 为核心、可安装到 DeepSeek Harness 的
 | 阶段 | Agent 产出 | 核心问题 |
 | --- | --- | --- |
 | 01 Creative Planning | 命题、情绪曲线、核心交互、约束、反目标、完成标准 | 这件作品到底在讲什么？ |
-| 02 Visual Direction | 视觉命题、设计 Token、材质规则、一个被实际检查过的 Style Frame | 它活在一个什么样的世界里？ |
-| 03 Motion & Interaction | 场景地图、交互矩阵、动态语法、状态转换 | 用户做什么，世界如何回应？ |
-| 04 Procedural Audio | 声音地图、Web Audio 架构、程序化环境音与事件音、静音与音量 | 当事情发生时，世界听起来怎样？ |
+| 02 Visual Direction | 视觉命题、设计 Token、材质规则、一个被实际检查过的 Style Frame，以及 `docs/experience-spec.md` 初版 | 它活在一个什么样的世界里？ |
+| 03 Motion & Interaction | 场景地图、交互矩阵、动态语法、状态转换，并写入 experience spec | 用户做什么，世界如何回应？ |
+| 04 Procedural Audio | 声音地图、Web Audio 架构、程序化环境音与事件音、静音与音量，并写入 experience spec | 当事情发生时，世界听起来怎样？ |
 | 05 Experience Validation | 真实浏览器流程、响应式与可访问性检查、证据、`docs/validation-report.md` | 对真实用户来说，它真的能工作吗？ |
 | 06 Creative Delivery | 最终构建、文档、署名与许可、诚实的交接 | 别人能否运行、理解并继续维护它？ |
 
-每个阶段都有独立参考文档，位于 [`skills/creative-studio/references/`](skills/creative-studio/references/)。Agent 在进入该阶段时才读取对应文件。
+每个阶段都有独立参考文档，位于 [`skills/creative-studio/references/`](skills/creative-studio/references/)。Agent 在进入该阶段时才读取对应文件。单独的 [`experience-spec.md`](skills/creative-studio/references/experience-spec.md) 模板从第 2 阶段开始创建，并在第 3、4 阶段持续更新。
 
 ### 六个工作原则
 
@@ -70,25 +70,33 @@ Creative Studio 是一个以 Skill 为核心、可安装到 DeepSeek Harness 的
 
 **环境：** DeepSeek Harness `0.3.0-rc.2` 或其他兼容的 `0.3.x` 版本。本项目是纯 JavaScript，没有构建步骤，也没有运行时依赖。
 
-### 从 GitHub 安装
+### 从 GitHub 安装（CLI profile）
 
 ```sh
 dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio
 ```
 
-如果你使用桌面端：
+使用你实际运行的、由 CLI 管理的 profile。`desktop` profile 由桌面端独占管理，独立 CLI 会拒绝该 profile。
 
-```sh
-dsh plugin --profile desktop add github:Hamlinliao/dsh-creative-studio
-```
+### 在桌面端安装
 
-包内没有 install script，因此不需要在 `allowBuilds` 中放行。安装后重启对应 profile（或重新打开桌面端），再新建会话。
+Desktop profile 只能由 Electron 应用管理，因此 `dsh plugin --profile desktop ...` 被拒绝是预期行为。在 DeepSeek Harness 桌面端：
+
+1. 打开 **Plugins → Add plugin**。
+2. 输入 `github:Hamlinliao/dsh-creative-studio` 并确认安装。
+3. 如果 **Creative studio** Bundle 尚未启用，启用它。
+
+插件管理器会安装 GitHub 上的包，并为 Desktop profile 激活 Bundle。
+
+包内没有 install script，因此不需要在 `allowBuilds` 中放行。CLI profile 安装后需重启对应 profile（或重新打开它），再新建会话。
 
 ### 卸载
 
 ```sh
 dsh plugin --profile web remove dsh-creative-studio
 ```
+
+桌面端请在 **Plugins** 页面移除该 Bundle。
 
 ### 本地安装
 
@@ -187,6 +195,7 @@ dsh-creative-studio/
 ├── cordis.patch.yml
 ├── icon.svg
 ├── locale/
+├── docs/
 ├── src/index.js
 ├── skills/creative-studio/
 │   ├── SKILL.md

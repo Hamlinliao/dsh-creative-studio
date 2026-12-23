@@ -59,6 +59,8 @@ Read a phase reference only when you enter that phase. Each reference contains t
 | 5. Experience Validation | A real browser run, fixes, evidence, and a validation report | [`references/validation.md`](references/validation.md) |
 | 6. Creative Delivery | A final build, usable documentation, and a truthful handoff | [`references/delivery.md`](references/delivery.md) |
 
+The living `docs/experience-spec.md` starts in phase 2 and is updated through phases 3 and 4. Use [`references/experience-spec.md`](references/experience-spec.md) as its template. The brief states what and why; the spec states how it behaves and how it will be checked.
+
 ### Phase 1 — Creative Planning
 
 Read `references/creative-brief.md`.
@@ -85,6 +87,7 @@ Choose a visual proposition specific enough to make decisions with.
 - Decide the subject, surface, light, composition, palette, typography, and texture. "Elegant" is not a direction; "watercolour food floats on warm handmade paper with generous emptiness" is.
 - Build a token system before building many sections. Define named colors, type roles, spacing rhythm, radii, shadows, and motion durations once.
 - Create one representative style frame as a real page or scene, inspect it in a browser at desktop and mobile sizes, then continue. Do not plan five pages and hope they agree later.
+- Start `docs/experience-spec.md` from `references/experience-spec.md`: record the promise, visual system, style frame, and first scene map. Leave placeholders for interaction and audio that you will fill in the next phases.
 - Protect the subject. If the experience is about a place, food, object, or person, make that subject unmistakable rather than hiding it under a trend.
 - Use original or user-supplied material when the work depends on cultural specificity. Keep names, spellings, and translations exact. Do not replace a specific cultural subject with generic decorations.
 - Avoid default AI visual language unless it is a deliberate choice: purple neon gradients, generic glass cards, random floating blobs, oversized generic type, and stock "futurism" without a reason.
@@ -100,6 +103,7 @@ Make the experience behave like a designed object.
 - Draw the scene map and the user's route through it. Name the states before animating them.
 - Define the primary interaction for each scene. If a scene has more than one primary interaction, make the hierarchy explicit.
 - Build an interaction matrix: input, visible response, audible response, state change, and fallback.
+- Add the scene map, interaction matrix, and motion grammar to `docs/experience-spec.md`. The spec is the contract you will test against.
 - Give every primary input a consequence. A hover that only adds a glow is not a relationship; a press that changes the subject, moves the world, or reveals a hidden layer is.
 - Set a motion budget. Choose a small set of durations and easing curves, and use them consistently. The largest transition should carry the largest change, not merely be the slowest.
 - Design loading, empty, error, reduced-motion, touch, and keyboard states rather than bolting them on at the end.
@@ -114,6 +118,7 @@ Read `references/procedural-audio.md`.
 Sound is a designed layer of the world, not a decorative afterthought.
 
 - Write the sound map: which scenes exist, which continuous beds they need, which events have sounds, and how those sounds connect to visible actions.
+- Add the sound map, trigger relationship, controls, and fallback behavior to `docs/experience-spec.md`.
 - Prefer Web Audio synthesis for environmental beds, micro-events, and ASMR-like textures when it serves the concept. Use recorded or licensed audio only when its quality and rights are clear.
 - Start audio only after an explicit user gesture. Always expose a persistent mute control and a volume control where audio matters.
 - Separate music, ambience, and events when the experience has more than a trivial sound bed. Mix them as roles, not as one undifferentiated track.
@@ -135,6 +140,7 @@ Validate the built experience in a real browser.
 - Watch the console and network. Missing assets, uncaught exceptions, and accidental external calls are defects.
 - Inspect actual screenshots. A visual description in your head is not evidence of visual quality.
 - Write `docs/validation-report.md` with what you ran, what passed, what failed, what you fixed, and what remains untested. Do not call something verified if you did not run it.
+- Check each acceptance criterion in `docs/experience-spec.md` and mark it as passed, failed, or not yet verified.
 
 **Gate:** no unresolved critical failure in the primary flow or responsive layout; known limitations are recorded; placeholder copy and broken assets are gone.
 
@@ -169,6 +175,7 @@ Before you call the work complete, check:
 - **Sound:** audio starts correctly, can be muted, is causally tied to the visual world, and respects rights.
 - **Consistency:** tokens, typography, materials, and motion belong to the same system while scenes keep their own character.
 - **Robustness:** mobile, keyboard, reduced motion, failure states, console, and network have been checked.
+- **Spec:** `docs/experience-spec.md` describes the final behavior and its acceptance criteria have been checked.
 - **Handoff:** the README and reports are true, readable, and complete.
 
 If any of these is missing, fix it or name it as an open issue. Do not describe intention as if it were the delivered result.

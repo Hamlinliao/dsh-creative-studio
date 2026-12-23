@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Creative studio",
-    "description": "Adds the creative-studio skill: a six-phase workflow for turning a human idea into a complete interactive digital experience. Plan the premise, direct the visuals, design motion and interaction, synthesize Web Audio sound, validate in a real browser, and prepare a delivery. Use it for interactive art, narrative websites, sound-driven experiences, and culturally grounded digital works. It guides the agent rather than generating a project automatically. The plugin reads only its bundled skill files, makes no network requests, and sends no telemetry. Disabling it removes the skill."
+    "description": "Adds the creative-studio skill: a six-phase workflow for turning a human idea into a complete interactive digital experience. Plan the premise, direct the visuals, design motion and interaction, synthesize Web Audio sound, validate in a real browser, and prepare a delivery. Use it for interactive art, narrative websites, sound-driven experiences, and culturally grounded digital works. Invoke with /creative-studio, or let the agent load it when the request matches. It guides the agent rather than generating a project automatically. The plugin reads only its bundled skill files, makes no network requests, and sends no telemetry. Disabling it removes the skill.",
+    "detail": "docs/DETAIL.md"
   }
 }

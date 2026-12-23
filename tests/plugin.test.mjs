@@ -70,6 +70,7 @@ test('model-facing skill body has no frontmatter and keeps all six phases', () =
     assert.ok(content.includes(phase), `missing ${phase}`);
   }
   assert.ok(content.includes('references/creative-brief.md'));
+  assert.ok(content.includes('references/experience-spec.md'));
   assert.ok(content.includes('references/procedural-audio.md'));
 });
 
@@ -84,6 +85,7 @@ test('stripFrontmatter removes only the leading YAML block', () => {
 test('all six phase references are present', () => {
   for (const file of [
     'creative-brief.md',
+    'experience-spec.md',
     'visual-direction.md',
     'motion-interaction.md',
     'procedural-audio.md',

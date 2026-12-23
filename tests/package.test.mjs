@@ -20,6 +20,7 @@ test('package manifest describes a DSH bundle', () => {
   assert.equal(pkg.engines.dsh, '^0.3.0-rc.2');
   assert.ok(pkg.files.includes('skills'));
   assert.ok(pkg.files.includes('src'));
+  assert.ok(pkg.files.includes('docs'));
   assert.ok(pkg.files.includes('locale'));
   assert.ok(pkg.files.includes('icon.svg'));
   assert.equal(pkg.exports['.'], './src/index.js');
@@ -38,7 +39,23 @@ test('locales contain display metadata for both languages', () => {
     assert.ok(meta.title.length > 0);
     assert.equal(typeof meta.description, 'string');
     assert.ok(meta.description.length > 20);
+    assert.ok(meta.description.includes('/creative-studio'));
+    assert.equal(typeof meta.detail, 'string');
+    assert.ok(existsSync(join(root, meta.detail)), `missing ${meta.detail}`);
+    const detail = readFileSync(join(root, meta.detail), 'utf8');
+    assert.equal(detail.trim().split('\n').length, 1);
+    assert.match(detail, /!\[[^\]]+\]\(preview\.svg\)/);
   }
+});
+
+test('plugin detail preview is a self-contained SVG with embedded examples', () => {
+  const svg = readFileSync(join(root, 'docs/preview.svg'), 'utf8');
+  assert.match(svg, /<svg[^>]*width="640"[^>]*height="300"/);
+  assert.match(svg, /viewBox="0 0 640 300"/);
+  assert.match(svg, /data:image\/jpeg;base64,/);
+  assert.doesNotMatch(svg, /<text/i);
+  assert.doesNotMatch(svg, /<script/i);
+  assert.doesNotMatch(svg, /<foreignObject/i);
 });
 
 test('icon is a self-contained 36x36 SVG without active content', () => {

@@ -187,3 +187,4 @@ The more a sound is supposed to feel like ASMR, the more the details matter: tex
 - Visible actions and event sounds are triggered by the same state change.
 - The experience remains legible when muted and when Web Audio is unavailable.
 - Levels are checked for obvious clipping; high-volume surprises are removed.
+- The sound map, controls, sources/licenses, and fallback behavior are recorded in `docs/experience-spec.md`.

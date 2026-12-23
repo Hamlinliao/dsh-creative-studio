@@ -89,3 +89,4 @@ Do not disable the interaction itself. Replace sweeping motion with an immediate
 - Keyboard, touch, and reduced-motion paths are implemented.
 - The largest motion is intentional and the world can rest.
 - State persists and resets correctly.
+- The scene map, interaction matrix, motion grammar, accessibility path, and affected acceptance criteria are recorded in `docs/experience-spec.md`.

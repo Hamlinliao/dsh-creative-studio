@@ -51,13 +51,13 @@ The six phases are a loop, not a waterfall. Enter at the phase that fits the cur
 | Phase | What the agent produces | Core question |
 | --- | --- | --- |
 | 01 Creative Planning | Premise, emotional arc, core interaction, constraints, anti-goals, definition of done | What is the one idea this experience is about? |
-| 02 Visual Direction | A visual proposition, design tokens, material rules, and one inspected style frame | What world does the idea live in? |
-| 03 Motion & Interaction | Scene map, interaction matrix, motion grammar, state transitions | What does the user do, and what answers? |
-| 04 Procedural Audio | Sound map, Web Audio graph, synthesized atmosphere and event sounds, mute/volume | What does the world sound like when something happens? |
+| 02 Visual Direction | A visual proposition, design tokens, material rules, one inspected style frame, and the first `docs/experience-spec.md` | What world does the idea live in? |
+| 03 Motion & Interaction | Scene map, interaction matrix, motion grammar, state transitions, all recorded in the experience spec | What does the user do, and what answers? |
+| 04 Procedural Audio | Sound map, Web Audio graph, synthesized atmosphere and event sounds, mute/volume, added to the experience spec | What does the world sound like when something happens? |
 | 05 Experience Validation | Real browser flows, responsive and accessibility checks, evidence, fixes, `docs/validation-report.md` | Does it actually work for a person? |
 | 06 Creative Delivery | Final build, documentation, credits, licenses, and a truthful handoff | Can someone else run, understand, and care for it? |
 
-Each phase has a dedicated reference under [`skills/creative-studio/references/`](skills/creative-studio/references/). The agent reads a reference only when it enters that phase.
+Each phase has a dedicated reference under [`skills/creative-studio/references/`](skills/creative-studio/references/). The agent reads a reference only when it enters that phase. A separate [`experience-spec.md`](skills/creative-studio/references/experience-spec.md) template is started in phase 2 and updated through phases 3 and 4.
 
 ### Working principles
 
@@ -74,20 +74,25 @@ These principles come from practice. The full reasoning lives in [`SKILL.md`](sk
 
 **Requirements:** DeepSeek Harness `0.3.0-rc.2` or another compatible `0.3.x` release. This package is pure JavaScript; there is no build step and no dependency to install.
 
-### From GitHub
+### From GitHub (CLI profiles)
 
 ```sh
 dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio
 ```
 
-Use the profile you actually run:
+Use the CLI-managed profile you actually run. The `desktop` profile is reserved for the Desktop application and is rejected by the standalone CLI.
 
-```sh
-# Desktop app profile
-dsh plugin --profile desktop add github:Hamlinliao/dsh-creative-studio
-```
+### In the Desktop app
 
-No `allowBuilds` entry is needed because the package ships its source without an install script. Start the profile after installation (or restart an already-running one) and open a new session.
+The Desktop profile is managed exclusively by the Electron app, so `dsh plugin --profile desktop ...` is rejected as expected. In DeepSeek Harness Desktop:
+
+1. Open **Plugins → Add plugin**.
+2. Enter `github:Hamlinliao/dsh-creative-studio` and confirm the install.
+3. Enable the **Creative studio** bundle if it is not already enabled.
+
+The plugin manager installs the GitHub package and activates the bundle for the Desktop profile.
+
+No `allowBuilds` entry is needed because the package ships its source without an install script. For CLI profiles, start the profile after installation (or restart an already-running one); then open a new session.
 
 ### Uninstall
 
@@ -95,13 +100,15 @@ No `allowBuilds` entry is needed because the package ships its source without an
 dsh plugin --profile web remove dsh-creative-studio
 ```
 
+In the Desktop app, remove the bundle from **Plugins**.
+
 ### Local checkout
 
 ```sh
 dsh plugin --profile web add /absolute/path/to/dsh-creative-studio
 ```
 
-You can also install a local checkout from the Desktop app's **Plugins** page.
+You can also install a local checkout through the Desktop app's **Plugins** page.
 
 ### Skill-only use
 
@@ -196,6 +203,10 @@ dsh-creative-studio/
 ├── locale/
 │   ├── en.json
 │   └── zh.json
+├── docs/
+│   ├── DETAIL.md
+│   ├── DETAIL.zh.md
+│   └── preview.svg
 ├── src/
 │   └── index.js               # registers creative-studio via ctx.skills.register()
 ├── skills/

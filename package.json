@@ -15,6 +15,7 @@
     "src",
     "skills",
     "examples",
+    "docs",
     "locale",
     "icon.svg",
     "cordis.patch.yml",
