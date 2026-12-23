@@ -90,6 +90,16 @@ Desktop profile 只能由 Electron 应用管理，因此 `dsh plugin --profile d
 
 包内没有 install script，因此不需要在 `allowBuilds` 中放行。CLI profile 安装后需重启对应 profile（或重新打开它），再新建会话。
 
+### 用 Release 压缩包安装
+
+如果网络无法完成 GitHub 的 Git 连接检查，可以安装 Release 中附带的构建包：
+
+```sh
+dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.0/dsh-creative-studio-0.1.0.tgz
+```
+
+桌面端 **Add plugin** 输入框也接受同一个 Release URL。
+
 ### 卸载
 
 ```sh
@@ -234,7 +244,7 @@ npm test
 - `package.json`、bundle patch、locale 与 icon 存在且一致；
 - 技能引用文档齐全。
 
-此外，插件已从 GitHub 安装到 DeepSeek Harness 0.3.0-rc.2：在独立 profile 中用 `dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio` 验证了安装与组合，在桌面 profile 中通过插件管理器验证了安装；`creative-studio` 已出现在会话技能目录中并成功加载。
+此外，插件在 DeepSeek Harness 0.3.0-rc.2 上完成了安装验证：独立 profile 通过 `dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio` 从 GitHub 安装并成功组合；桌面 profile 通过插件管理器加载同一插件。`creative-studio` 已出现在会话技能目录中并成功加载。
 
 ## 路线图
 

@@ -94,6 +94,16 @@ The plugin manager installs the GitHub package and activates the bundle for the 
 
 No `allowBuilds` entry is needed because the package ships its source without an install script. For CLI profiles, start the profile after installation (or restart an already-running one); then open a new session.
 
+### Release tarball
+
+If a network cannot complete the GitHub Git connection check, install the built package attached to the release:
+
+```sh
+dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.0/dsh-creative-studio-0.1.0.tgz
+```
+
+The Desktop **Add plugin** field accepts the same release URL.
+
 ### Uninstall
 
 ```sh
@@ -251,7 +261,7 @@ The test suite uses Node's built-in test runner and verifies:
 - the package manifest, bundle patch, locales, and icon are present and internally consistent;
 - required skill references exist.
 
-The package was installed on DeepSeek Harness 0.3.0-rc.2 from GitHub (`dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio` in an isolated profile) and in the Desktop profile through the plugin manager. On the live profile the `creative-studio` skill appears in the session catalog and loads successfully.
+The package was installed from GitHub in an isolated DeepSeek Harness 0.3.0-rc.2 profile with `dsh plugin --profile web add github:Hamlinliao/dsh-creative-studio`; the Desktop profile loads the same plugin through the plugin manager. On the live profile the `creative-studio` skill appears in the session catalog and loads successfully.
 
 ## Roadmap
 
