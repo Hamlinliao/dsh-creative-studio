@@ -2,9 +2,9 @@
 
 English | [中文](README.zh-CN.md)
 
-**Agentic creative workflow for DeepSeek Harness.**
+**A Skill-based Plugin for DeepSeek Harness.**
 
-Turn human imagination into complete interactive digital experiences.
+An agentic creative workflow for turning human imagination into complete interactive digital experiences.
 
 [![DSH plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-14243D)](https://github.com/topics/dsh-plugin)
 [![version](https://img.shields.io/badge/version-0.1.0-B5492F)](CHANGELOG.md)
@@ -17,7 +17,7 @@ Agent · Creative Tools · Digital Art · MIT License
   <img src="examples/eleven-tastes/cover.jpg" alt="龙游十一味 homepage" width="64%">
 </p>
 
-Creative Studio is a skill-first DeepSeek Harness plugin for making small, intentional, finished interactive works. It gives an agent a working method for the part of creative software that is hardest to reduce to code generation: finding the idea, holding a visual world together, making interaction and sound belong to each other, and proving that the thing actually works in a browser.
+Creative Studio is a skill-based DeepSeek Harness plugin for making small, intentional, finished interactive works. It gives an agent a working method for the part of creative software that is hardest to reduce to code generation: finding the idea, holding a visual world together, making interaction and sound belong to each other, and proving that the thing actually works in a browser.
 
 The workflow is distilled from two real produced works, [风阅秋日 / A Day in the Autumn Wind](examples/autumn-wind/README.md) and [龙游十一味 / Longyou Eleven Tastes](examples/eleven-tastes/README.md). Those projects predate the plugin and are reference cases, not outputs of it.
 
@@ -265,7 +265,7 @@ The package was installed from GitHub in an isolated DeepSeek Harness 0.3.0-rc.2
 
 ## Roadmap
 
-The current release is a skill-first plugin. Planned work:
+The current release is a skill-based plugin. Planned work:
 
 - **v0.2** — deterministic creative planning artifacts: a structured brief/spec tool with project-level storage and validation.
 - **v0.3** — reusable procedural audio recipes and an audio/interaction inspect tool for generated projects.

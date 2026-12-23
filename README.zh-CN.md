@@ -2,9 +2,9 @@
 
 [English](README.md) | 中文
 
-**面向 DeepSeek Harness 的 Agentic 创意工作流。**
+**面向 DeepSeek Harness 的 Skill-based Plugin。**
 
-把人的想象，推进为完整的交互式数字体验。
+通过 Agentic 创意工作流，把人的想象推进为完整的交互式数字体验。
 
 [![DSH plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-14243D)](https://github.com/topics/dsh-plugin)
 [![version](https://img.shields.io/badge/version-0.1.0-B5492F)](CHANGELOG.md)
