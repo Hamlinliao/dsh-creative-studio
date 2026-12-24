@@ -1,6 +1,6 @@
 {
-  "name": "dsh-creative-studio",
-  "version": "0.1.0",
+  "name": "@hamlinliao/dsh-creative-studio",
+  "version": "0.1.1",
   "description": "An agentic creative workflow for DeepSeek Harness: plan, direct, build, sound, validate, and deliver interactive digital experiences.",
   "type": "module",
   "main": "./src/index.js",

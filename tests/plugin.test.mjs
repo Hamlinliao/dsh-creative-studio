@@ -10,7 +10,7 @@ const skillFile = fileURLToPath(
 );
 
 test('plugin module exposes the expected Cordis contract', () => {
-  assert.equal(name, 'dsh-creative-studio');
+  assert.equal(name, '@hamlinliao/dsh-creative-studio');
   assert.deepEqual(inject, ['skills']);
   assert.equal(typeof apply, 'function');
 });
@@ -36,7 +36,7 @@ test('apply registers one creative-studio runtime skill', () => {
   assert.deepEqual(skill.invocation, { modelInvocable: true, userInvocable: true });
   assert.match(skill.description, /six-phase creative workflow/i);
   assert.match(skill.whenToUse, /interactive digital experience/i);
-  assert.equal(skill.metadata.version, '0.1.0');
+  assert.equal(skill.metadata.version, '0.1.1');
   assert.equal(skill.metadata.phases, 6);
   assert.equal(skill.resourceBase.kind, 'directory');
   assert.equal(skill.resourceBase.path, fileURLToPath(

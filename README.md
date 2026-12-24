@@ -7,7 +7,7 @@ English | [中文](README.zh-CN.md)
 An agentic creative workflow for turning human imagination into complete interactive digital experiences.
 
 [![DSH plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-14243D)](https://github.com/topics/dsh-plugin)
-[![version](https://img.shields.io/badge/version-0.1.0-B5492F)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.1.1-B5492F)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-5F7160)](LICENSE)
 
 Agent · Creative Tools · Digital Art · MIT License
@@ -99,7 +99,7 @@ No `allowBuilds` entry is needed because the package ships its source without an
 If a network cannot complete the GitHub Git connection check, install the built package attached to the release:
 
 ```sh
-dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.0/dsh-creative-studio-0.1.0.tgz
+dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.1/hamlinliao-dsh-creative-studio-0.1.1.tgz
 ```
 
 The Desktop **Add plugin** field accepts the same release URL.
@@ -107,7 +107,7 @@ The Desktop **Add plugin** field accepts the same release URL.
 ### Uninstall
 
 ```sh
-dsh plugin --profile web remove dsh-creative-studio
+dsh plugin --profile web remove @hamlinliao/dsh-creative-studio
 ```
 
 In the Desktop app, remove the bundle from **Plugins**.

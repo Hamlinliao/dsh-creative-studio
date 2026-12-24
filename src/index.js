@@ -35,7 +35,7 @@ export function stripFrontmatter(markdown) {
     .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
 }
 
-export const name = 'dsh-creative-studio';
+export const name = '@hamlinliao/dsh-creative-studio';
 export const inject = ['skills'];
 
 /**
@@ -62,7 +62,7 @@ export function apply(ctx) {
     resourceBase: { kind: 'directory', path: skillDirectory },
     content,
     metadata: {
-      version: '0.1.0',
+      version: '0.1.1',
       phases: 6,
     },
   });

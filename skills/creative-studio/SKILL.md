@@ -3,7 +3,7 @@ name: creative-studio
 description: "Guide an agent through a six-phase creative workflow that turns a human idea into a complete interactive digital experience: creative planning, visual direction, motion and interaction, procedural Web Audio, browser validation, and delivery. Use for interactive art, narrative or immersive websites, sound-driven experiences, generative visuals, and culturally grounded digital works."
 whenToUse: "Use when the user wants to concept, design, build, sound-design, validate, or finish an interactive digital experience, especially when visual consistency, meaningful interaction, procedural audio, or end-to-end browser verification matters. Not for routine CRUD or simple page generation."
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Hamlin Liao"
 ---
 

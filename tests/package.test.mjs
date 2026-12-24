@@ -12,8 +12,8 @@ function readJson(file) {
 
 test('package manifest describes a DSH bundle', () => {
   const pkg = readJson('package.json');
-  assert.equal(pkg.name, 'dsh-creative-studio');
-  assert.equal(pkg.version, '0.1.0');
+  assert.equal(pkg.name, '@hamlinliao/dsh-creative-studio');
+  assert.equal(pkg.version, '0.1.1');
   assert.equal(pkg.type, 'module');
   assert.equal(pkg.license, 'MIT');
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml');
@@ -29,7 +29,7 @@ test('package manifest describes a DSH bundle', () => {
 test('bundle patch inserts the package row', () => {
   const patch = readFileSync(join(root, 'cordis.patch.yml'), 'utf8');
   assert.match(patch, /-\s*id:\s*dsh-creative-studio/);
-  assert.match(patch, /name:\s*dsh-creative-studio/);
+  assert.match(patch, /name:\s*'@hamlinliao\/dsh-creative-studio'/);
 });
 
 test('locales contain display metadata for both languages', () => {

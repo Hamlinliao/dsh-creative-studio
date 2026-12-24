@@ -7,7 +7,7 @@
 通过 Agentic 创意工作流，把人的想象推进为完整的交互式数字体验。
 
 [![DSH plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-14243D)](https://github.com/topics/dsh-plugin)
-[![version](https://img.shields.io/badge/version-0.1.0-B5492F)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-0.1.1-B5492F)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-5F7160)](LICENSE)
 
 Agent · Creative Tools · Digital Art · MIT License
@@ -19,7 +19,7 @@ Agent · Creative Tools · Digital Art · MIT License
 
 Creative Studio 是一个以 Skill 为核心、可安装到 DeepSeek Harness 的创意工作流。它不替你生成一个网站，而是让 Agent 学会怎样完成一件有明确想法的交互作品：找到命题、建立视觉世界、让交互与声音互为因果，最后在真实浏览器里证明它真的成立。
 
-这套方法来自两件已经完成的作品：[《风阅秋日》](examples/autumn-wind/README.md)与[《龙游十一味》](examples/eleven-tastes/README.md)。这两件作品早于插件存在，是方法的来源和实践案例，不是 v0.1.0 自动生成的产物。
+这套方法来自两件已经完成的作品：[《风阅秋日》](examples/autumn-wind/README.md)与[《龙游十一味》](examples/eleven-tastes/README.md)。这两件作品早于插件存在，是方法的来源和实践案例，不是插件自动生成的产物。
 
 ## 它是什么
 
@@ -95,7 +95,7 @@ Desktop profile 只能由 Electron 应用管理，因此 `dsh plugin --profile d
 如果网络无法完成 GitHub 的 Git 连接检查，可以安装 Release 中附带的构建包：
 
 ```sh
-dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.0/dsh-creative-studio-0.1.0.tgz
+dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/releases/download/v0.1.1/hamlinliao-dsh-creative-studio-0.1.1.tgz
 ```
 
 桌面端 **Add plugin** 输入框也接受同一个 Release URL。
@@ -103,7 +103,7 @@ dsh plugin --profile web add https://github.com/Hamlinliao/dsh-creative-studio/r
 ### 卸载
 
 ```sh
-dsh plugin --profile web remove dsh-creative-studio
+dsh plugin --profile web remove @hamlinliao/dsh-creative-studio
 ```
 
 桌面端请在 **Plugins** 页面移除该 Bundle。

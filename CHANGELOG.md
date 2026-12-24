@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] — 2026-12-24
+
+- Rename the npm package from `dsh-creative-studio` to `@hamlinliao/dsh-creative-studio` to avoid a naming collision with an existing plugin in the community catalog.
+- Keep the repository name, GitHub install address, and `creative-studio` skill name unchanged.
+- Publish a new v0.1.1 release tarball.
+
 ## [0.1.0] — 2026-12-23
 
 Initial public release.
